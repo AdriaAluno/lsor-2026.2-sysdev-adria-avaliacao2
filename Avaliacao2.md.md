@@ -13,7 +13,7 @@
 - **Matrícula:** 2024335585
 - **Usuário administrativo na VM:** `administrador`
 - **Usuário pessoal criado na VM:** `adriasilva`
-- **Repositório no GitHub:** `[INSIRA O LINK DO SEU REPOSITÓRIO]`
+- **Repositório no GitHub:** http://github.com/AdriaAluno/lsor-2026.2-sysdev-adria-avaliacao2/edit/main/Avaliacao2.md.md
 - **Data de realização:** 23/11/2026
 
 > **Atenção:** os comandos e as interpretações abaixo estão preparados para execução. Substitua os campos entre colchetes pelos valores reais obtidos na sua VM e inclua os prints verdadeiros na pasta `prints/`. Não use saídas ou capturas simuladas.
