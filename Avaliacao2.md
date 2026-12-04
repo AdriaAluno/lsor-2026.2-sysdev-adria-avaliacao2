@@ -502,32 +502,6 @@ ls -l /srv/hackathon/web/inscritos.txt
 
 ![Q10 - Permissões antes e depois](prints/q10_permissoes.png)
 
-### Testar o acesso de Bruno e Carla
-
-**Bruno:**
-
-```bash
-su - bruno
-cat /srv/hackathon/web/inscritos.txt
-exit
-```
-
-**Resultado esperado:** leitura permitida, pois Bruno pertence ao grupo `equipe-web`, que possui permissão de leitura no arquivo e de travessia no diretório.
-
-**Carla:**
-
-```bash
-su - carla
-cat /srv/hackathon/web/inscritos.txt
-exit
-```
-
-**Resultado esperado:** `Permission denied`, pois Carla pertence ao grupo `equipe-mobile`, não ao grupo `equipe-web`, e os demais usuários não possuem permissão de leitura no arquivo.
-
-![Q10 - Testes de acesso de Bruno e Carla](prints/q10_teste_bruno_carla.png)
-
----
-
 ## Conferência final
 
 Antes de entregar, verificar:
