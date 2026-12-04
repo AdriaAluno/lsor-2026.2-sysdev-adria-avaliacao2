@@ -1,8 +1,8 @@
 # CADERNO DE RESPOSTAS: AVALIAÇÃO PRÁTICA II
 
-**Disciplina:** Laboratório de Sistemas Operacionais e Redes (LSOR)  
-**Professor:** Alaelson Jatobá  
-**Semestre Letivo:** 2026.02  
+**Disciplina:** Laboratório de Sistemas Operacionais e Redes (LSOR)
+**Professor:** Alaelson Jatobá
+**Semestre Letivo:** 2026.02
 **Curso:** Técnico Integrado em Desenvolvimento de Sistemas
 
 ---
@@ -338,11 +338,11 @@ Como `administrador`, executar:
 ```bash
 cd /srv/hackathon
 
-su ana
+su adriasilva
 pwd
 exit
 
-su - ana
+su - adriasilva
 pwd
 exit
 ```
