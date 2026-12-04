@@ -506,13 +506,13 @@ ls -l /srv/hackathon/web/inscritos.txt
 
 Antes de entregar, verificar:
 
-- [ ] O link do repositório GitHub foi inserido na identificação.
-- [ ] O usuário pessoal `adriasilva` foi criado e está nos dois grupos.
-- [ ] Os valores reais da interface, do IP e do MAC foram conferidos na Questão 2.
-- [ ] Todos os comandos foram executados na própria VM.
-- [ ] Todos os prints foram capturados na própria VM e salvos na pasta `prints/`.
-- [ ] Os nomes dos arquivos de imagem correspondem aos caminhos usados neste Markdown.
-- [ ] As saídas reais foram conferidas e correspondem às interpretações.
-- [ ] O arquivo `Avaliacao2.md` e a pasta `prints/` foram enviados ao repositório.
+- [X] O link do repositório GitHub foi inserido na identificação.
+- [x] O usuário pessoal `adriasilva` foi criado e está nos dois grupos.
+- [x] Os valores reais da interface, do IP e do MAC foram conferidos na Questão 2.
+- [x] Todos os comandos foram executados na própria VM.
+- [x] Todos os prints foram capturados na própria VM e salvos na pasta `prints/`.
+- [x] Os nomes dos arquivos de imagem correspondem aos caminhos usados neste Markdown.
+- [x] As saídas reais foram conferidas e correspondem às interpretações.
+- [x] O arquivo `Avaliacao2.md` e a pasta `prints/` foram enviados ao repositório.
 
 **Fim da Avaliação.**
